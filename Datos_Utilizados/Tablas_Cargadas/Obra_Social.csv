@@ -1,0 +1,1001 @@
+id_os,docente,tipo_personal,caracter,p_servicio,dependencia
+1,30000000,Permanente,Activo,8,Norman-Hess
+2,30000001,Temporal,Activo,17,Pena-Brown
+3,30000002,Temporal,Pasivo,37,Dawson and Sons
+4,30000003,Temporal,Pasivo,35,Chavez-Blankenship
+5,30000004,Permanente,Pasivo,35,Willis and Sons
+6,30000005,Permanente,Activo,45,Williams Murphy and
+7,30000006,Temporal,Activo,38,Hendrix Barnett and
+8,30000007,Permanente,Pasivo,21,Anderson Inc
+9,30000008,Temporal,Activo,15,Jackson Miller and 
+10,30000009,Permanente,Pasivo,14,Reeves Coleman and 
+11,30000010,Temporal,Pasivo,9,Herman Inc
+12,30000011,Temporal,Activo,31,Kelly-Harris
+13,30000012,Temporal,Activo,47,Smith-Williams
+14,30000013,Temporal,Activo,21,Anderson Jones and 
+15,30000014,Temporal,Activo,39,Bradley-Mcdonald
+16,30000015,Temporal,Activo,42,Richardson Inc
+17,30000016,Temporal,Activo,31,Hayden Ellis and Jo
+18,30000017,Permanente,Pasivo,23,Cummings-Lee
+19,30000018,Temporal,Pasivo,6,Hodge and Sons
+20,30000019,Temporal,Pasivo,3,Callahan LLC
+21,30000020,Temporal,Pasivo,29,Dorsey and Sons
+22,30000021,Permanente,Activo,29,Roberts-Stone
+23,30000022,Permanente,Activo,19,Little Skinner and 
+24,30000023,Temporal,Pasivo,30,Adams Group
+25,30000024,Temporal,Activo,12,Morgan-Christensen
+26,30000025,Temporal,Pasivo,8,Haynes Harris and A
+27,30000026,Temporal,Activo,41,Pruitt Group
+28,30000027,Permanente,Activo,46,Richard Turner and 
+29,30000028,Permanente,Activo,49,Mcclain Inc
+30,30000029,Temporal,Activo,16,Foley Lawrence and 
+31,30000030,Permanente,Pasivo,43,Santiago-Harris
+32,30000031,Temporal,Activo,20,Carson Odom and Smi
+33,30000032,Permanente,Activo,31,Elliott and Sons
+34,30000033,Temporal,Pasivo,3,Fox Richard and War
+35,30000034,Temporal,Pasivo,23,Campos-Keller
+36,30000035,Temporal,Activo,23,Olson-Hoover
+37,30000036,Permanente,Pasivo,20,Carter Johnson and 
+38,30000037,Permanente,Activo,30,Kennedy Group
+39,30000038,Temporal,Pasivo,26,Patrick LLC
+40,30000039,Permanente,Activo,41,Combs-Davis
+41,30000040,Permanente,Pasivo,20,Coleman Ltd
+42,30000041,Temporal,Pasivo,31,Hall-Payne
+43,30000042,Temporal,Pasivo,33,Beasley-Mcgee
+44,30000043,Temporal,Pasivo,9,Campbell Group
+45,30000044,Permanente,Activo,15,Robinson-Smith
+46,30000045,Permanente,Pasivo,22,Daniels-Williams
+47,30000046,Temporal,Activo,12,Patel-Price
+48,30000047,Permanente,Pasivo,24,Macdonald-Figueroa
+49,30000048,Permanente,Pasivo,13,Stone-Franklin
+50,30000049,Permanente,Activo,7,Baker-Long
+51,30000050,Permanente,Activo,9,Wilson Potter and G
+52,30000051,Permanente,Activo,27,Allen PLC
+53,30000052,Permanente,Activo,13,Wilson Inc
+54,30000053,Permanente,Activo,40,Hoffman-Ross
+55,30000054,Temporal,Pasivo,40,Dixon-May
+56,30000055,Temporal,Pasivo,41,Bennett Ltd
+57,30000056,Permanente,Pasivo,16,Garcia-Anderson
+58,30000057,Temporal,Activo,47,Poole Brown and Duk
+59,30000058,Permanente,Pasivo,25,Hines Miles and Gar
+60,30000059,Permanente,Pasivo,13,Harrison Group
+61,30000060,Temporal,Activo,46,Hendrix Banks and G
+62,30000061,Permanente,Pasivo,39,Gordon Ltd
+63,30000062,Permanente,Pasivo,8,Fischer LLC
+64,30000063,Temporal,Pasivo,22,Mcconnell Ltd
+65,30000064,Temporal,Pasivo,24,Garcia-Craig
+66,30000065,Permanente,Pasivo,18,Allen-Frank
+67,30000066,Permanente,Pasivo,1,Jenkins Inc
+68,30000067,Temporal,Activo,27,Young-Richards
+69,30000068,Temporal,Pasivo,35,Cole LLC
+70,30000069,Permanente,Activo,15,Johnson Campos and 
+71,30000070,Temporal,Pasivo,43,Franklin Mueller an
+72,30000071,Temporal,Activo,44,Yang-Smith
+73,30000072,Temporal,Pasivo,35,Miller-Neal
+74,30000073,Temporal,Activo,23,Stanton Miller and 
+75,30000074,Permanente,Pasivo,30,Fisher Stafford and
+76,30000075,Permanente,Activo,38,Hernandez-Petty
+77,30000076,Permanente,Pasivo,1,Erickson Group
+78,30000077,Temporal,Activo,50,Kidd Young and Rami
+79,30000078,Permanente,Pasivo,30,Patton LLC
+80,30000079,Permanente,Pasivo,35,Hunt LLC
+81,30000080,Permanente,Activo,6,Mcintyre-Garcia
+82,30000081,Temporal,Pasivo,10,Brown Ltd
+83,30000082,Permanente,Activo,28,Jacobs-Smith
+84,30000083,Temporal,Pasivo,10,Martinez Stafford a
+85,30000084,Temporal,Pasivo,47,Casey-Mullins
+86,30000085,Permanente,Activo,12,Lopez-Clark
+87,30000086,Temporal,Activo,18,Crawford Ltd
+88,30000087,Temporal,Pasivo,13,Hooper-Ashley
+89,30000088,Permanente,Activo,36,Brooks Richardson a
+90,30000089,Permanente,Pasivo,23,Schroeder and Sons
+91,30000090,Temporal,Pasivo,15,Anderson-Walker
+92,30000091,Temporal,Activo,49,Nelson LLC
+93,30000092,Temporal,Activo,42,Thomas-Lowery
+94,30000093,Permanente,Pasivo,18,Simpson Lewis and F
+95,30000094,Permanente,Activo,14,Tucker Cooper and B
+96,30000095,Permanente,Pasivo,7,Holloway Jones and 
+97,30000096,Permanente,Pasivo,45,Hughes Inc
+98,30000097,Permanente,Pasivo,3,Patel Cowan and Rot
+99,30000098,Permanente,Pasivo,35,Crosby Yoder and Es
+100,30000099,Temporal,Activo,7,Calderon-Roberts
+101,30000100,Permanente,Pasivo,38,Campbell Lucero and
+102,30000101,Permanente,Pasivo,13,Barnett-Woods
+103,30000102,Temporal,Activo,44,Williams Ltd
+104,30000103,Permanente,Pasivo,8,Vaughan Cooper and 
+105,30000104,Permanente,Activo,49,Jensen Ltd
+106,30000105,Permanente,Activo,37,Martinez Christense
+107,30000106,Permanente,Pasivo,22,Moreno-Phillips
+108,30000107,Permanente,Activo,39,Webb-Berry
+109,30000108,Permanente,Activo,50,Haley and Sons
+110,30000109,Permanente,Pasivo,8,Todd-White
+111,30000110,Temporal,Activo,44,Reed Ltd
+112,30000111,Temporal,Pasivo,25,Waller Vargas and P
+113,30000112,Permanente,Pasivo,10,Kelly Vasquez and B
+114,30000113,Permanente,Pasivo,48,Williams Inc
+115,30000114,Permanente,Pasivo,42,Gomez Thompson and 
+116,30000115,Permanente,Activo,21,Espinoza-Martinez
+117,30000116,Permanente,Activo,31,Morales Wu and Ford
+118,30000117,Permanente,Activo,29,Cruz Wise and Beasl
+119,30000118,Temporal,Activo,36,Williams Mcbride an
+120,30000119,Temporal,Activo,15,Brown Tran and Clar
+121,30000120,Temporal,Pasivo,21,Garcia Group
+122,30000121,Temporal,Pasivo,12,Harris Shaw and Lin
+123,30000122,Temporal,Activo,41,Robbins Group
+124,30000123,Permanente,Pasivo,32,Anderson-Hart
+125,30000124,Temporal,Activo,44,Merritt-Smith
+126,30000125,Permanente,Pasivo,30,Lee Oliver and Davi
+127,30000126,Temporal,Activo,19,Lewis-Patel
+128,30000127,Permanente,Pasivo,19,Franklin Group
+129,30000128,Temporal,Pasivo,6,Duffy PLC
+130,30000129,Temporal,Pasivo,19,Ward Cook and Smith
+131,30000130,Permanente,Pasivo,37,Nelson Group
+132,30000131,Temporal,Pasivo,18,Ford-Johnson
+133,30000132,Temporal,Activo,10,Bush-Brown
+134,30000133,Temporal,Pasivo,49,Horn-Alvarado
+135,30000134,Permanente,Pasivo,46,Wood and Sons
+136,30000135,Temporal,Activo,45,Moore and Sons
+137,30000136,Permanente,Activo,10,Richardson PLC
+138,30000137,Temporal,Pasivo,15,Aguilar-Pugh
+139,30000138,Temporal,Pasivo,41,Sullivan LLC
+140,30000139,Permanente,Pasivo,3,Charles Delacruz an
+141,30000140,Temporal,Pasivo,20,Wright LLC
+142,30000141,Permanente,Pasivo,21,Rodriguez Fuentes a
+143,30000142,Temporal,Pasivo,31,Jackson Inc
+144,30000143,Temporal,Activo,24,Reese-Miller
+145,30000144,Permanente,Pasivo,33,Warren Palmer and K
+146,30000145,Permanente,Activo,44,Garrett Lopez and T
+147,30000146,Permanente,Pasivo,46,Cobb-Perry
+148,30000147,Temporal,Activo,45,Estes Nelson and Li
+149,30000148,Temporal,Pasivo,43,Bell-Baird
+150,30000149,Temporal,Pasivo,2,Levine Jones and Du
+151,30000150,Temporal,Pasivo,39,Sims Ritter and Joh
+152,30000151,Permanente,Pasivo,45,Smith-Hill
+153,30000152,Permanente,Pasivo,48,Martinez-Patterson
+154,30000153,Permanente,Activo,48,Jones Ltd
+155,30000154,Temporal,Activo,2,Keith PLC
+156,30000155,Temporal,Pasivo,37,Tapia Herrera and M
+157,30000156,Permanente,Pasivo,43,Ray Roberts and But
+158,30000157,Temporal,Pasivo,14,Austin Munoz and Ke
+159,30000158,Temporal,Pasivo,21,Roth-Crawford
+160,30000159,Temporal,Pasivo,42,Schwartz and Sons
+161,30000160,Permanente,Pasivo,42,Moore LLC
+162,30000161,Temporal,Activo,49,Rogers-Brewer
+163,30000162,Temporal,Activo,1,Hinton and Sons
+164,30000163,Temporal,Activo,24,Nielsen-Griffin
+165,30000164,Permanente,Activo,20,Lara Harrison and B
+166,30000165,Permanente,Pasivo,50,Fernandez-Underwood
+167,30000166,Temporal,Activo,8,Patel Smith and Jon
+168,30000167,Temporal,Activo,33,Walker-Herrera
+169,30000168,Temporal,Activo,12,Hughes Inc
+170,30000169,Temporal,Activo,20,Perez Garcia and An
+171,30000170,Temporal,Pasivo,32,Perry Ross and Hard
+172,30000171,Temporal,Pasivo,24,Reed-Smith
+173,30000172,Permanente,Pasivo,32,Delgado Robinson an
+174,30000173,Temporal,Activo,10,Hall Patton and Wat
+175,30000174,Temporal,Activo,13,King Powell and Dav
+176,30000175,Temporal,Activo,22,Mason Garcia and Kh
+177,30000176,Permanente,Pasivo,5,Vargas LLC
+178,30000177,Temporal,Activo,23,Carroll Robertson a
+179,30000178,Permanente,Pasivo,44,Richardson Austin a
+180,30000179,Permanente,Activo,14,Kirby Wright and My
+181,30000180,Permanente,Pasivo,29,White Austin and Th
+182,30000181,Temporal,Pasivo,20,Reese-Bailey
+183,30000182,Temporal,Activo,33,Patel Williams and 
+184,30000183,Permanente,Pasivo,47,Taylor Inc
+185,30000184,Temporal,Activo,6,Maddox Duncan and F
+186,30000185,Temporal,Pasivo,10,Thomas Smith and Fr
+187,30000186,Temporal,Pasivo,18,Rogers PLC
+188,30000187,Temporal,Pasivo,6,Coffey Group
+189,30000188,Temporal,Pasivo,40,Coleman Ball and Mu
+190,30000189,Permanente,Pasivo,12,Jones LLC
+191,30000190,Temporal,Pasivo,36,Young Ingram and Gr
+192,30000191,Temporal,Pasivo,35,Lee-Garcia
+193,30000192,Permanente,Activo,10,Sanders Chapman and
+194,30000193,Temporal,Pasivo,28,Hansen Group
+195,30000194,Temporal,Pasivo,31,Randall Jackson and
+196,30000195,Permanente,Pasivo,33,Fields-Lynn
+197,30000196,Permanente,Activo,7,Hernandez-Johnson
+198,30000197,Temporal,Pasivo,23,Baker Williams and 
+199,30000198,Temporal,Activo,15,Mcdowell-Wallace
+200,30000199,Permanente,Pasivo,8,Powell Valenzuela a
+201,30000200,Permanente,Pasivo,41,Thompson Benton and
+202,30000201,Permanente,Activo,24,Harris Group
+203,30000202,Permanente,Activo,25,Washington Melendez
+204,30000203,Permanente,Activo,21,Williams Group
+205,30000204,Temporal,Activo,33,Parker White and Fo
+206,30000205,Temporal,Activo,16,Cook Group
+207,30000206,Permanente,Activo,22,Mcmillan-Wright
+208,30000207,Permanente,Activo,7,Singleton Salazar a
+209,30000208,Temporal,Activo,1,Rogers Group
+210,30000209,Temporal,Pasivo,4,Williams-Carpenter
+211,30000210,Temporal,Activo,2,Mccoy-Hunter
+212,30000211,Temporal,Activo,18,Cochran Gutierrez a
+213,30000212,Temporal,Activo,48,Ballard PLC
+214,30000213,Permanente,Activo,23,Graves-Cooley
+215,30000214,Permanente,Activo,40,Brewer-Evans
+216,30000215,Permanente,Activo,40,Duncan-Morgan
+217,30000216,Permanente,Pasivo,19,Mueller-Phillips
+218,30000217,Temporal,Pasivo,36,Hartman-Kelley
+219,30000218,Temporal,Pasivo,15,Jordan Davis and Gu
+220,30000219,Permanente,Pasivo,18,Blanchard Ltd
+221,30000220,Temporal,Activo,15,Campbell-Williams
+222,30000221,Permanente,Pasivo,13,Young Group
+223,30000222,Permanente,Activo,50,Nunez Browning and 
+224,30000223,Temporal,Activo,14,Smith Gonzalez and 
+225,30000224,Permanente,Activo,48,Phillips PLC
+226,30000225,Temporal,Pasivo,21,Williams PLC
+227,30000226,Temporal,Pasivo,41,Colon-Smith
+228,30000227,Temporal,Pasivo,13,Ward-Smith
+229,30000228,Permanente,Pasivo,12,Gonzalez Rodriguez 
+230,30000229,Permanente,Activo,45,Cummings PLC
+231,30000230,Permanente,Pasivo,43,Martin-Weaver
+232,30000231,Permanente,Activo,17,Parker Ward and Men
+233,30000232,Permanente,Pasivo,11,Lang and Sons
+234,30000233,Temporal,Pasivo,50,Zimmerman Warner an
+235,30000234,Permanente,Activo,31,Hartman Smith and M
+236,30000235,Permanente,Activo,45,Harrison-Herrera
+237,30000236,Temporal,Activo,4,Johnson Simmons and
+238,30000237,Permanente,Pasivo,12,Berger Fox and Davi
+239,30000238,Permanente,Pasivo,41,Miller Benton and R
+240,30000239,Permanente,Pasivo,12,Tucker-Hunter
+241,30000240,Temporal,Pasivo,33,Robbins PLC
+242,30000241,Temporal,Pasivo,46,Burch Carter and Ph
+243,30000242,Temporal,Pasivo,47,Walls Group
+244,30000243,Permanente,Activo,6,Morgan-Mann
+245,30000244,Temporal,Activo,41,Barr Hamilton and P
+246,30000245,Temporal,Activo,19,Greene-Vazquez
+247,30000246,Temporal,Activo,41,Brooks Young and Sm
+248,30000247,Temporal,Activo,32,Nielsen Inc
+249,30000248,Permanente,Activo,41,Miller-Johnson
+250,30000249,Permanente,Pasivo,26,Torres Group
+251,30000250,Permanente,Pasivo,37,Morris-Ball
+252,30000251,Temporal,Pasivo,2,Young-Jacobs
+253,30000252,Temporal,Activo,4,Watson Leonard and 
+254,30000253,Permanente,Pasivo,39,Kim PLC
+255,30000254,Permanente,Activo,10,Delgado Ltd
+256,30000255,Permanente,Pasivo,16,Mcdaniel Alvarado a
+257,30000256,Permanente,Pasivo,3,Palmer Kelly and Fa
+258,30000257,Permanente,Activo,15,Santiago LLC
+259,30000258,Permanente,Pasivo,24,Parsons-Martinez
+260,30000259,Temporal,Activo,24,Williams and Sons
+261,30000260,Permanente,Pasivo,16,Novak Inc
+262,30000261,Temporal,Pasivo,21,Sullivan-Brown
+263,30000262,Temporal,Activo,45,Snyder Ltd
+264,30000263,Permanente,Pasivo,40,Jones Bradshaw and 
+265,30000264,Temporal,Activo,24,Roberts Ward and Re
+266,30000265,Temporal,Pasivo,20,Raymond Montoya and
+267,30000266,Temporal,Pasivo,19,Ochoa Avila and Tyl
+268,30000267,Permanente,Pasivo,15,Malone PLC
+269,30000268,Temporal,Activo,16,Hall Flynn and Evan
+270,30000269,Temporal,Pasivo,3,Jenkins Phillips an
+271,30000270,Permanente,Activo,10,Smith Group
+272,30000271,Temporal,Pasivo,45,Garcia-Stephenson
+273,30000272,Permanente,Activo,18,Prince Herrera and 
+274,30000273,Temporal,Pasivo,47,Thompson and Sons
+275,30000274,Permanente,Activo,10,Ali-Tyler
+276,30000275,Permanente,Pasivo,24,Guerra Torres and C
+277,30000276,Temporal,Pasivo,33,Andrews-Peterson
+278,30000277,Temporal,Pasivo,15,Mccall Molina and S
+279,30000278,Permanente,Activo,27,Phillips Wilson and
+280,30000279,Permanente,Activo,13,Fitzgerald-Williams
+281,30000280,Temporal,Activo,31,George Ltd
+282,30000281,Permanente,Pasivo,28,Medina-Cruz
+283,30000282,Permanente,Pasivo,33,Campos Group
+284,30000283,Temporal,Pasivo,33,Lane and Sons
+285,30000284,Permanente,Activo,7,Haas-Garrett
+286,30000285,Permanente,Pasivo,33,Holland Ltd
+287,30000286,Temporal,Activo,49,Garza PLC
+288,30000287,Permanente,Activo,36,Ruiz Ltd
+289,30000288,Permanente,Activo,43,Mccormick Baird and
+290,30000289,Temporal,Pasivo,19,Webb-Ray
+291,30000290,Permanente,Pasivo,9,Navarro Ltd
+292,30000291,Permanente,Activo,12,Rodriguez PLC
+293,30000292,Permanente,Pasivo,14,Jacobson Rivera and
+294,30000293,Permanente,Pasivo,32,Cochran Smith and A
+295,30000294,Permanente,Pasivo,16,Fry-Romero
+296,30000295,Temporal,Activo,30,Cooper-Acosta
+297,30000296,Permanente,Activo,2,Lopez LLC
+298,30000297,Temporal,Pasivo,6,Hill Inc
+299,30000298,Permanente,Pasivo,23,Simpson LLC
+300,30000299,Temporal,Activo,24,Blair LLC
+301,30000300,Temporal,Activo,44,Andersen PLC
+302,30000301,Permanente,Activo,6,Good George and Spe
+303,30000302,Permanente,Activo,26,Fischer Reese and E
+304,30000303,Temporal,Activo,13,Yang Harrison and S
+305,30000304,Permanente,Pasivo,3,Munoz PLC
+306,30000305,Permanente,Pasivo,38,Barnes Cook and Arc
+307,30000306,Temporal,Activo,11,Green PLC
+308,30000307,Temporal,Activo,37,Knight-Compton
+309,30000308,Temporal,Pasivo,5,Lee Ramos and Middl
+310,30000309,Temporal,Pasivo,49,Valdez-Holt
+311,30000310,Permanente,Pasivo,26,Rivera Ltd
+312,30000311,Temporal,Activo,38,Bailey Group
+313,30000312,Permanente,Activo,9,Jackson Miller and 
+314,30000313,Permanente,Pasivo,3,Bennett Perez and S
+315,30000314,Permanente,Activo,19,Allen Ltd
+316,30000315,Temporal,Activo,37,Morrow-Kent
+317,30000316,Permanente,Activo,19,Washington-Cooper
+318,30000317,Permanente,Pasivo,21,Phillips Carter and
+319,30000318,Permanente,Activo,44,Rivera PLC
+320,30000319,Temporal,Pasivo,47,Stewart Ltd
+321,30000320,Temporal,Pasivo,5,Harris Holland and 
+322,30000321,Temporal,Activo,50,Miller-Phillips
+323,30000322,Temporal,Pasivo,25,Cross LLC
+324,30000323,Permanente,Pasivo,49,Little Stewart and 
+325,30000324,Permanente,Activo,10,Wilson-White
+326,30000325,Temporal,Activo,18,Nguyen-Scott
+327,30000326,Permanente,Pasivo,37,Joseph Flowers and 
+328,30000327,Temporal,Activo,39,Griffin-Huang
+329,30000328,Temporal,Pasivo,25,Jones-Hutchinson
+330,30000329,Temporal,Pasivo,13,Osborne Inc
+331,30000330,Permanente,Pasivo,37,Garrett Carter and 
+332,30000331,Temporal,Pasivo,16,Matthews LLC
+333,30000332,Temporal,Pasivo,22,Young Carter and Ha
+334,30000333,Temporal,Activo,10,Sullivan-Harrington
+335,30000334,Permanente,Activo,23,Russell Fernandez a
+336,30000335,Temporal,Activo,8,Williams Garcia and
+337,30000336,Permanente,Pasivo,41,Thomas PLC
+338,30000337,Permanente,Activo,26,Hardy Clark and Sul
+339,30000338,Temporal,Activo,25,Mccann Group
+340,30000339,Permanente,Pasivo,25,Aguilar PLC
+341,30000340,Permanente,Pasivo,10,Stephens Pittman an
+342,30000341,Permanente,Pasivo,20,Benson Adams and Sm
+343,30000342,Temporal,Activo,14,Simpson Hill and Sa
+344,30000343,Permanente,Activo,44,Williams-Stewart
+345,30000344,Temporal,Activo,43,Hamilton Garrison a
+346,30000345,Temporal,Activo,6,Smith Alvarado and 
+347,30000346,Temporal,Activo,26,Carter LLC
+348,30000347,Temporal,Activo,13,Willis Ltd
+349,30000348,Temporal,Pasivo,12,Church and Sons
+350,30000349,Permanente,Activo,24,Dennis Evans and He
+351,30000350,Temporal,Activo,7,Willis Williams and
+352,30000351,Permanente,Pasivo,23,Trujillo Inc
+353,30000352,Permanente,Activo,29,Frazier-Thompson
+354,30000353,Temporal,Activo,4,Williams LLC
+355,30000354,Temporal,Pasivo,1,Burch-Turner
+356,30000355,Permanente,Pasivo,4,Gonzales Carlson an
+357,30000356,Temporal,Activo,44,Austin Ltd
+358,30000357,Temporal,Activo,43,Contreras Cuevas an
+359,30000358,Permanente,Pasivo,15,Fields Li and Moral
+360,30000359,Permanente,Activo,32,Stone PLC
+361,30000360,Temporal,Activo,48,Perez Black and Mar
+362,30000361,Temporal,Activo,2,James-Vargas
+363,30000362,Temporal,Activo,31,Bowen PLC
+364,30000363,Permanente,Pasivo,50,Nixon Inc
+365,30000364,Temporal,Pasivo,29,Collins Roberts and
+366,30000365,Temporal,Activo,23,Clements-Jones
+367,30000366,Permanente,Pasivo,22,Hoffman-Thomas
+368,30000367,Temporal,Activo,16,Beard Ltd
+369,30000368,Permanente,Pasivo,34,Taylor PLC
+370,30000369,Permanente,Pasivo,11,Carson LLC
+371,30000370,Permanente,Activo,12,Miller Garrett and 
+372,30000371,Permanente,Activo,35,Gillespie PLC
+373,30000372,Temporal,Activo,33,Bennett-Larson
+374,30000373,Temporal,Pasivo,33,Brown Inc
+375,30000374,Temporal,Pasivo,49,Martinez-Johnson
+376,30000375,Permanente,Pasivo,4,Spencer PLC
+377,30000376,Permanente,Activo,49,Hernandez Williams 
+378,30000377,Temporal,Pasivo,28,Burgess LLC
+379,30000378,Permanente,Pasivo,40,Carter Wilson and D
+380,30000379,Temporal,Activo,30,Davenport-King
+381,30000380,Temporal,Activo,41,Krueger Ltd
+382,30000381,Temporal,Activo,15,Keller Porter and S
+383,30000382,Permanente,Pasivo,15,Larson-Guerrero
+384,30000383,Temporal,Activo,35,Becker-Hamilton
+385,30000384,Temporal,Pasivo,26,Black Dunn and Kais
+386,30000385,Permanente,Pasivo,46,Navarro-West
+387,30000386,Temporal,Activo,8,Peck Clarke and Mad
+388,30000387,Temporal,Activo,11,Watkins LLC
+389,30000388,Permanente,Pasivo,45,Carter and Sons
+390,30000389,Temporal,Pasivo,13,Blankenship Group
+391,30000390,Temporal,Activo,5,Byrd Ltd
+392,30000391,Permanente,Activo,35,Mccoy Valentine and
+393,30000392,Temporal,Activo,8,Duarte-Mitchell
+394,30000393,Permanente,Pasivo,30,Robinson Douglas an
+395,30000394,Permanente,Pasivo,49,Edwards-Garza
+396,30000395,Temporal,Pasivo,50,Sherman Rich and Ca
+397,30000396,Temporal,Activo,42,Vasquez-Andrews
+398,30000397,Temporal,Activo,16,White Group
+399,30000398,Temporal,Pasivo,4,Riley and Sons
+400,30000399,Permanente,Pasivo,31,Terry Tanner and Le
+401,30000400,Temporal,Pasivo,32,Allen-Trevino
+402,30000401,Permanente,Activo,31,Leonard-Kline
+403,30000402,Permanente,Pasivo,46,Taylor Chen and Mor
+404,30000403,Temporal,Pasivo,16,Zimmerman-Stanley
+405,30000404,Permanente,Activo,30,Lopez LLC
+406,30000405,Permanente,Activo,20,Taylor Davis and Ro
+407,30000406,Permanente,Activo,17,Torres LLC
+408,30000407,Permanente,Pasivo,24,Delgado-Becker
+409,30000408,Permanente,Activo,7,Robbins LLC
+410,30000409,Temporal,Activo,47,Miller Inc
+411,30000410,Permanente,Pasivo,24,Norman-Knight
+412,30000411,Permanente,Pasivo,11,Elliott Inc
+413,30000412,Permanente,Activo,4,Quinn Group
+414,30000413,Temporal,Activo,34,Roberts-Mccarty
+415,30000414,Temporal,Activo,44,Ibarra Group
+416,30000415,Permanente,Activo,48,Hoffman-Carter
+417,30000416,Permanente,Pasivo,11,King PLC
+418,30000417,Permanente,Activo,50,Mahoney-Church
+419,30000418,Permanente,Pasivo,50,Schwartz Inc
+420,30000419,Permanente,Pasivo,29,Bennett Group
+421,30000420,Permanente,Pasivo,41,Murray Hall and Goo
+422,30000421,Temporal,Pasivo,50,Mcneil Inc
+423,30000422,Permanente,Pasivo,6,Stewart-Patel
+424,30000423,Permanente,Activo,18,Powell-Houston
+425,30000424,Permanente,Activo,4,Griffin Washington 
+426,30000425,Temporal,Pasivo,38,Armstrong-Ortega
+427,30000426,Permanente,Pasivo,42,Bradford Inc
+428,30000427,Permanente,Pasivo,46,Jones-Miller
+429,30000428,Temporal,Activo,31,Johnson Boone and C
+430,30000429,Permanente,Activo,24,Smith Ltd
+431,30000430,Permanente,Pasivo,16,Tucker Charles and 
+432,30000431,Temporal,Activo,39,Little-Phillips
+433,30000432,Temporal,Activo,42,Washington PLC
+434,30000433,Permanente,Activo,33,Sherman LLC
+435,30000434,Permanente,Activo,38,Lewis-Gonzalez
+436,30000435,Temporal,Activo,50,Davis Duffy and Joh
+437,30000436,Temporal,Pasivo,20,Best and Sons
+438,30000437,Temporal,Activo,30,Diaz Wright and Oco
+439,30000438,Permanente,Activo,31,Johnson Cruz and Ro
+440,30000439,Temporal,Pasivo,42,Rubio LLC
+441,30000440,Permanente,Activo,39,Duncan Thomas and M
+442,30000441,Temporal,Pasivo,6,Walsh-Smith
+443,30000442,Permanente,Pasivo,41,Hooper-Mullins
+444,30000443,Permanente,Activo,50,Moore Webster and J
+445,30000444,Temporal,Activo,9,Pace and Sons
+446,30000445,Permanente,Pasivo,27,Pacheco-Allen
+447,30000446,Permanente,Pasivo,23,Stewart Whitehead a
+448,30000447,Temporal,Pasivo,35,Burke Ltd
+449,30000448,Temporal,Activo,24,Torres Inc
+450,30000449,Permanente,Activo,45,Baker-Beasley
+451,30000450,Permanente,Activo,17,Pope Hernandez and 
+452,30000451,Temporal,Activo,32,Powell and Sons
+453,30000452,Temporal,Activo,8,Murray Miller and M
+454,30000453,Temporal,Activo,27,Maxwell PLC
+455,30000454,Permanente,Pasivo,37,Chung LLC
+456,30000455,Permanente,Activo,14,Mills Group
+457,30000456,Permanente,Activo,26,Hess-Coffey
+458,30000457,Temporal,Activo,34,Perez Carr and John
+459,30000458,Permanente,Pasivo,10,Marks-Oneill
+460,30000459,Permanente,Pasivo,25,Lin PLC
+461,30000460,Temporal,Pasivo,35,Taylor Ltd
+462,30000461,Permanente,Pasivo,35,Burns-Cobb
+463,30000462,Temporal,Pasivo,11,Boyd-Johnson
+464,30000463,Permanente,Activo,50,Williams and Sons
+465,30000464,Permanente,Pasivo,38,Saunders Young and 
+466,30000465,Temporal,Activo,15,Gross Bailey and Ke
+467,30000466,Temporal,Activo,13,Hays and Sons
+468,30000467,Permanente,Activo,24,Frost PLC
+469,30000468,Temporal,Pasivo,26,Larsen-Ortega
+470,30000469,Permanente,Activo,33,Vargas Miller and L
+471,30000470,Temporal,Pasivo,13,Jackson-Bradford
+472,30000471,Permanente,Activo,44,Smith Group
+473,30000472,Permanente,Activo,9,Reed Jones and Esco
+474,30000473,Temporal,Activo,36,Fuller Brown and Ga
+475,30000474,Temporal,Pasivo,27,Mccullough Gardner 
+476,30000475,Permanente,Pasivo,28,Phillips-Jones
+477,30000476,Temporal,Activo,18,Curtis Bradford and
+478,30000477,Temporal,Activo,44,Wilson-Stone
+479,30000478,Temporal,Activo,36,Johnson Jackson and
+480,30000479,Permanente,Activo,9,Mcclure-Romero
+481,30000480,Permanente,Activo,48,Thompson Edwards an
+482,30000481,Permanente,Pasivo,2,Mccall-Chen
+483,30000482,Permanente,Activo,24,Sanders-Burns
+484,30000483,Permanente,Activo,14,Frazier Ltd
+485,30000484,Temporal,Activo,24,Finley LLC
+486,30000485,Permanente,Pasivo,20,Pitts Inc
+487,30000486,Temporal,Activo,5,Hanson Ltd
+488,30000487,Temporal,Activo,38,Perez-Thomas
+489,30000488,Temporal,Activo,10,Garcia Phillips and
+490,30000489,Permanente,Activo,41,Moore Blankenship a
+491,30000490,Permanente,Activo,13,Holmes Group
+492,30000491,Temporal,Pasivo,48,Lowe-Travis
+493,30000492,Temporal,Activo,34,Osborne PLC
+494,30000493,Temporal,Pasivo,31,Kemp Kelly and Prui
+495,30000494,Temporal,Pasivo,40,Martinez-Clark
+496,30000495,Permanente,Pasivo,30,Carter-Wilson
+497,30000496,Temporal,Activo,24,Campbell Group
+498,30000497,Temporal,Pasivo,20,Atkins Avila and Sa
+499,30000498,Permanente,Pasivo,40,Martin Maldonado an
+500,30000499,Temporal,Pasivo,15,Sexton-Cook
+501,30000500,Permanente,Activo,15,Smith-Hall
+502,30000501,Temporal,Pasivo,49,Wolf Ltd
+503,30000502,Permanente,Activo,17,Burch-Barry
+504,30000503,Permanente,Activo,17,Gray Wilkinson and 
+505,30000504,Permanente,Pasivo,13,Mckenzie PLC
+506,30000505,Temporal,Pasivo,34,Fletcher and Sons
+507,30000506,Permanente,Activo,46,Jones Group
+508,30000507,Temporal,Pasivo,23,Andrade-Daugherty
+509,30000508,Temporal,Pasivo,44,Phillips Taylor and
+510,30000509,Temporal,Pasivo,28,Lang Clark and Gree
+511,30000510,Permanente,Activo,42,Richardson and Sons
+512,30000511,Temporal,Activo,11,Garza-Barajas
+513,30000512,Temporal,Activo,2,Hernandez Ellis and
+514,30000513,Permanente,Pasivo,29,Perez Adams and Was
+515,30000514,Permanente,Activo,24,Williams Campbell a
+516,30000515,Permanente,Pasivo,31,Cooper Brown and Jo
+517,30000516,Temporal,Activo,17,Harris-Watkins
+518,30000517,Temporal,Activo,12,Williams Ltd
+519,30000518,Permanente,Activo,9,Bruce Group
+520,30000519,Temporal,Pasivo,44,Underwood-Valentine
+521,30000520,Permanente,Pasivo,34,Russell-Long
+522,30000521,Permanente,Pasivo,33,Sullivan Beasley an
+523,30000522,Permanente,Pasivo,20,Oconnor-Fernandez
+524,30000523,Temporal,Pasivo,48,Murray Group
+525,30000524,Temporal,Activo,37,Martinez LLC
+526,30000525,Temporal,Activo,40,George-Anderson
+527,30000526,Temporal,Activo,5,Gibbs Rodriguez and
+528,30000527,Permanente,Pasivo,1,Bean Ltd
+529,30000528,Permanente,Activo,18,Barnes and Sons
+530,30000529,Permanente,Activo,28,Ward Lopez and Sull
+531,30000530,Permanente,Pasivo,9,Stewart Myers and F
+532,30000531,Permanente,Pasivo,37,Lynn-Taylor
+533,30000532,Permanente,Activo,12,Rhodes Group
+534,30000533,Permanente,Activo,25,Jarvis-Nguyen
+535,30000534,Permanente,Activo,27,Baker Ltd
+536,30000535,Permanente,Activo,1,Lang Inc
+537,30000536,Permanente,Activo,39,Scott LLC
+538,30000537,Temporal,Pasivo,10,Mendez Inc
+539,30000538,Temporal,Activo,15,Allison-Gomez
+540,30000539,Permanente,Pasivo,48,Cruz-Long
+541,30000540,Temporal,Activo,39,Armstrong Salazar a
+542,30000541,Temporal,Pasivo,17,Taylor Harris and G
+543,30000542,Temporal,Activo,23,Martin Group
+544,30000543,Permanente,Activo,39,Sanders Group
+545,30000544,Permanente,Pasivo,4,Allen Group
+546,30000545,Permanente,Pasivo,47,Harris Inc
+547,30000546,Permanente,Pasivo,48,Brown Inc
+548,30000547,Permanente,Pasivo,44,Huang-Everett
+549,30000548,Temporal,Activo,4,Gonzalez Ruiz and L
+550,30000549,Permanente,Pasivo,9,Martin Floyd and Sa
+551,30000550,Temporal,Pasivo,32,Padilla Blair and R
+552,30000551,Temporal,Activo,50,Mata PLC
+553,30000552,Permanente,Activo,45,Evans Russell and S
+554,30000553,Permanente,Pasivo,35,Carrillo King and P
+555,30000554,Permanente,Activo,38,Harris LLC
+556,30000555,Temporal,Pasivo,2,Evans-Lee
+557,30000556,Temporal,Activo,9,Scott Luna and Park
+558,30000557,Permanente,Pasivo,22,Williams-Evans
+559,30000558,Temporal,Activo,30,Marquez LLC
+560,30000559,Temporal,Pasivo,43,Dominguez Torres an
+561,30000560,Temporal,Activo,28,Martinez-Cordova
+562,30000561,Permanente,Pasivo,40,Obrien Group
+563,30000562,Temporal,Activo,37,Daugherty Hughes an
+564,30000563,Permanente,Activo,45,Fields Barron and M
+565,30000564,Temporal,Pasivo,20,Frederick PLC
+566,30000565,Temporal,Pasivo,27,Costa Group
+567,30000566,Permanente,Pasivo,10,Wood-Williamson
+568,30000567,Temporal,Pasivo,30,Barnett Inc
+569,30000568,Permanente,Activo,7,Frank Smith and Smi
+570,30000569,Temporal,Pasivo,46,Carroll PLC
+571,30000570,Permanente,Activo,35,Garrison Benitez an
+572,30000571,Temporal,Activo,7,Miller and Sons
+573,30000572,Permanente,Activo,23,Cummings LLC
+574,30000573,Temporal,Activo,27,Murphy Green and Ve
+575,30000574,Temporal,Pasivo,20,Graham-Melendez
+576,30000575,Permanente,Pasivo,40,Vasquez PLC
+577,30000576,Permanente,Pasivo,48,Bell Inc
+578,30000577,Permanente,Pasivo,23,Saunders-Brown
+579,30000578,Temporal,Pasivo,1,Ball Williamson and
+580,30000579,Temporal,Activo,36,Thomas Group
+581,30000580,Permanente,Activo,39,Lee Shepherd and Ra
+582,30000581,Permanente,Activo,24,Howard LLC
+583,30000582,Permanente,Activo,38,Martinez Ltd
+584,30000583,Temporal,Activo,5,White-Moore
+585,30000584,Temporal,Pasivo,39,English-Williams
+586,30000585,Temporal,Pasivo,8,Dickerson and Sons
+587,30000586,Permanente,Pasivo,42,Poole-Brown
+588,30000587,Temporal,Activo,22,Reyes Wyatt and Pet
+589,30000588,Permanente,Pasivo,6,Perry Norman and Ba
+590,30000589,Temporal,Pasivo,23,Smith Tapia and Rob
+591,30000590,Permanente,Pasivo,11,Johnson Kim and New
+592,30000591,Temporal,Activo,14,Dougherty and Sons
+593,30000592,Permanente,Pasivo,34,Vincent-Hood
+594,30000593,Permanente,Pasivo,7,Ellis Banks and Rui
+595,30000594,Temporal,Activo,20,Price-Castro
+596,30000595,Temporal,Pasivo,38,Suarez-Thomas
+597,30000596,Permanente,Activo,8,King Miller and Chu
+598,30000597,Temporal,Activo,25,Miller-Mullins
+599,30000598,Temporal,Pasivo,28,Carter-James
+600,30000599,Temporal,Activo,34,Blake Dixon and Whi
+601,30000600,Temporal,Pasivo,21,Rogers-King
+602,30000601,Temporal,Pasivo,47,Moody-Coleman
+603,30000602,Permanente,Activo,7,Fitzgerald-Mendoza
+604,30000603,Permanente,Activo,36,Garcia and Sons
+605,30000604,Temporal,Activo,24,Patterson Hill and 
+606,30000605,Permanente,Pasivo,21,Moore Gibson and Be
+607,30000606,Permanente,Pasivo,25,Vazquez-Kennedy
+608,30000607,Permanente,Pasivo,12,Cobb-Owen
+609,30000608,Temporal,Activo,7,Smith-Jensen
+610,30000609,Temporal,Activo,49,Shaw-Leonard
+611,30000610,Temporal,Activo,35,House LLC
+612,30000611,Permanente,Pasivo,26,Madden-Clark
+613,30000612,Temporal,Activo,28,Walker Collins and 
+614,30000613,Temporal,Activo,3,Brock PLC
+615,30000614,Permanente,Activo,39,King-Crane
+616,30000615,Permanente,Pasivo,27,Little Blevins and 
+617,30000616,Permanente,Activo,32,Howe LLC
+618,30000617,Permanente,Activo,37,Baker PLC
+619,30000618,Permanente,Activo,5,Miller Tucker and L
+620,30000619,Temporal,Pasivo,3,Dodson-Johnston
+621,30000620,Permanente,Activo,38,Vaughn Ryan and Sch
+622,30000621,Temporal,Pasivo,2,Mitchell Miller and
+623,30000622,Temporal,Pasivo,36,Gibson-Molina
+624,30000623,Permanente,Pasivo,46,Nunez-Hernandez
+625,30000624,Permanente,Pasivo,43,Nguyen-Buck
+626,30000625,Permanente,Pasivo,31,Burns Ltd
+627,30000626,Permanente,Activo,22,Terrell Ltd
+628,30000627,Permanente,Pasivo,16,Gross Inc
+629,30000628,Permanente,Activo,4,Wilson Phillips and
+630,30000629,Permanente,Activo,11,Ramirez Ltd
+631,30000630,Permanente,Activo,6,Smith Ltd
+632,30000631,Temporal,Activo,28,Berger Watson and H
+633,30000632,Permanente,Pasivo,2,King Morgan and Mcb
+634,30000633,Temporal,Activo,22,Ramos Group
+635,30000634,Permanente,Activo,4,Dalton Johnson and 
+636,30000635,Temporal,Activo,31,Martinez Ltd
+637,30000636,Temporal,Activo,40,Salas LLC
+638,30000637,Permanente,Activo,3,Thomas-Reynolds
+639,30000638,Permanente,Activo,42,Rivera-Diaz
+640,30000639,Temporal,Pasivo,12,Campbell Craig and 
+641,30000640,Permanente,Pasivo,35,Smith Case and Hugh
+642,30000641,Temporal,Pasivo,14,Nguyen Allen and Ca
+643,30000642,Temporal,Pasivo,19,Branch-Macias
+644,30000643,Permanente,Pasivo,10,Wallace Group
+645,30000644,Temporal,Activo,6,Benson-Garner
+646,30000645,Permanente,Pasivo,43,Douglas Morales and
+647,30000646,Permanente,Pasivo,17,Mendoza Koch and Co
+648,30000647,Permanente,Pasivo,11,Thompson-Allen
+649,30000648,Temporal,Activo,34,Foster LLC
+650,30000649,Temporal,Activo,21,Shepard PLC
+651,30000650,Temporal,Activo,7,Harding Ltd
+652,30000651,Permanente,Pasivo,11,Peters Group
+653,30000652,Temporal,Pasivo,24,Meyers-Clark
+654,30000653,Permanente,Activo,14,Rose-Wood
+655,30000654,Temporal,Activo,36,Morris Holder and J
+656,30000655,Permanente,Activo,23,Arellano-Diaz
+657,30000656,Temporal,Activo,22,Andrews and Sons
+658,30000657,Permanente,Activo,15,Taylor-Caldwell
+659,30000658,Temporal,Pasivo,5,Jefferson Group
+660,30000659,Temporal,Activo,10,Wright-Barker
+661,30000660,Permanente,Activo,35,Mejia Velazquez and
+662,30000661,Permanente,Pasivo,48,Hayes Turner and Ha
+663,30000662,Temporal,Pasivo,22,White-Garcia
+664,30000663,Temporal,Activo,46,Smith-Anderson
+665,30000664,Temporal,Pasivo,10,Hutchinson-Hunt
+666,30000665,Temporal,Activo,49,Keith LLC
+667,30000666,Temporal,Pasivo,25,Morales Blackburn a
+668,30000667,Temporal,Activo,36,Gonzalez and Sons
+669,30000668,Temporal,Activo,4,Clark Inc
+670,30000669,Permanente,Activo,33,Thomas Smith and Hu
+671,30000670,Temporal,Activo,38,Martinez Rodriguez 
+672,30000671,Temporal,Activo,41,Perez Newman and Bu
+673,30000672,Permanente,Activo,28,Rasmussen-Bradley
+674,30000673,Permanente,Activo,40,White Olson and Sco
+675,30000674,Temporal,Pasivo,37,Berg Inc
+676,30000675,Permanente,Activo,22,Robinson-Ortiz
+677,30000676,Temporal,Activo,10,Fleming-Cabrera
+678,30000677,Temporal,Pasivo,18,Villarreal-Tanner
+679,30000678,Temporal,Pasivo,29,Lopez and Sons
+680,30000679,Permanente,Pasivo,7,Mcdonald PLC
+681,30000680,Permanente,Activo,18,Tate-Gutierrez
+682,30000681,Permanente,Activo,31,Duarte LLC
+683,30000682,Temporal,Pasivo,44,Noble-Curtis
+684,30000683,Permanente,Activo,41,Huffman-Hernandez
+685,30000684,Temporal,Pasivo,19,Tran LLC
+686,30000685,Temporal,Activo,11,Fuller and Sons
+687,30000686,Permanente,Pasivo,18,Williams-Garcia
+688,30000687,Permanente,Activo,21,May Downs and Cruz
+689,30000688,Temporal,Pasivo,25,Reed LLC
+690,30000689,Permanente,Pasivo,22,Bailey Anthony and 
+691,30000690,Permanente,Pasivo,10,Edwards Hansen and 
+692,30000691,Temporal,Pasivo,5,Stephenson Green an
+693,30000692,Permanente,Activo,49,Hurley Group
+694,30000693,Temporal,Pasivo,44,Jacobs-Bender
+695,30000694,Temporal,Pasivo,38,Fischer-Price
+696,30000695,Temporal,Activo,2,Holloway West and G
+697,30000696,Temporal,Pasivo,9,Avery-Cook
+698,30000697,Permanente,Activo,21,Black-Lewis
+699,30000698,Permanente,Activo,28,Hunter-Franco
+700,30000699,Temporal,Pasivo,18,Mahoney-Lawrence
+701,30000700,Permanente,Pasivo,3,Frazier-Scott
+702,30000701,Temporal,Activo,43,Ramos Duarte and Pe
+703,30000702,Temporal,Pasivo,2,Collins-Washington
+704,30000703,Permanente,Pasivo,23,Wilson Johnson and 
+705,30000704,Temporal,Activo,11,Williamson-Phillips
+706,30000705,Temporal,Activo,13,Spencer-Miller
+707,30000706,Permanente,Activo,25,Fuller Arias and Ma
+708,30000707,Permanente,Pasivo,28,Robertson-Brown
+709,30000708,Permanente,Activo,40,York Brooks and Joh
+710,30000709,Temporal,Pasivo,17,Garner Wilkinson an
+711,30000710,Permanente,Activo,12,Payne Group
+712,30000711,Permanente,Activo,41,Reynolds Group
+713,30000712,Permanente,Activo,11,Jones PLC
+714,30000713,Permanente,Pasivo,44,Sims Allen and Reye
+715,30000714,Temporal,Pasivo,49,Hobbs-Johns
+716,30000715,Temporal,Pasivo,21,Williams and Sons
+717,30000716,Temporal,Pasivo,48,Thomas and Sons
+718,30000717,Permanente,Pasivo,28,Smith-Davis
+719,30000718,Permanente,Activo,9,Hawkins-Brown
+720,30000719,Permanente,Pasivo,14,Fisher Ltd
+721,30000720,Temporal,Activo,50,Hoffman Ferguson an
+722,30000721,Temporal,Activo,30,Moreno Fuentes and 
+723,30000722,Temporal,Pasivo,17,Gonzalez Abbott and
+724,30000723,Permanente,Pasivo,42,Washington Mooney a
+725,30000724,Permanente,Activo,17,Larsen Martinez and
+726,30000725,Permanente,Activo,35,White Burgess and D
+727,30000726,Temporal,Activo,23,Carter Garcia and E
+728,30000727,Temporal,Pasivo,32,Rios Hayes and Lyon
+729,30000728,Permanente,Pasivo,21,Lee-Aguilar
+730,30000729,Temporal,Pasivo,7,Moran Group
+731,30000730,Temporal,Activo,23,Schneider-Flynn
+732,30000731,Permanente,Pasivo,20,Welch PLC
+733,30000732,Temporal,Activo,42,Garcia Pruitt and B
+734,30000733,Temporal,Activo,16,Chambers Hughes and
+735,30000734,Temporal,Pasivo,13,Martin Johnson and 
+736,30000735,Temporal,Pasivo,50,Serrano Miller and 
+737,30000736,Permanente,Activo,49,Brown Murphy and Co
+738,30000737,Permanente,Pasivo,41,Duncan-Hall
+739,30000738,Temporal,Pasivo,26,Smith West and Hern
+740,30000739,Temporal,Pasivo,12,Baker-Nelson
+741,30000740,Permanente,Pasivo,50,Ramos LLC
+742,30000741,Permanente,Pasivo,4,Charles-Cordova
+743,30000742,Temporal,Pasivo,14,Morris-Rodgers
+744,30000743,Permanente,Activo,39,Hamilton Odom and H
+745,30000744,Temporal,Pasivo,35,Olson-Wood
+746,30000745,Permanente,Pasivo,39,Gonzalez-Gomez
+747,30000746,Temporal,Activo,39,Martinez Schultz an
+748,30000747,Temporal,Activo,13,Mills Elliott and G
+749,30000748,Temporal,Pasivo,6,Wright-Payne
+750,30000749,Temporal,Pasivo,19,Moore-Salazar
+751,30000750,Permanente,Activo,13,Soto Webb and Jacob
+752,30000751,Temporal,Pasivo,10,Odonnell-Greene
+753,30000752,Permanente,Activo,22,Hahn PLC
+754,30000753,Permanente,Pasivo,42,Taylor Lin and Harr
+755,30000754,Permanente,Pasivo,19,Brown-Spencer
+756,30000755,Temporal,Pasivo,10,Hamilton and Sons
+757,30000756,Temporal,Pasivo,40,Campbell-Stone
+758,30000757,Permanente,Activo,35,Torres Palmer and M
+759,30000758,Permanente,Pasivo,42,Leonard Cross and S
+760,30000759,Permanente,Activo,29,Porter-Hernandez
+761,30000760,Temporal,Activo,10,Weber Douglas and J
+762,30000761,Permanente,Pasivo,5,Brown Miles and War
+763,30000762,Permanente,Pasivo,43,Sanchez Ltd
+764,30000763,Permanente,Pasivo,9,Reynolds Inc
+765,30000764,Temporal,Activo,2,Lewis and Sons
+766,30000765,Temporal,Activo,9,Brown Ltd
+767,30000766,Permanente,Activo,42,Smith Inc
+768,30000767,Temporal,Activo,25,Gomez Ltd
+769,30000768,Temporal,Pasivo,9,Johnson Mcclain and
+770,30000769,Temporal,Activo,20,Ross-Hill
+771,30000770,Permanente,Pasivo,31,Rivera-Cain
+772,30000771,Permanente,Activo,18,Snyder Lopez and Ha
+773,30000772,Permanente,Pasivo,27,Anderson Curtis and
+774,30000773,Temporal,Pasivo,26,Mcguire Smith and G
+775,30000774,Permanente,Pasivo,16,Franklin PLC
+776,30000775,Temporal,Pasivo,48,Davis-Roberts
+777,30000776,Permanente,Pasivo,28,Glover Whitaker and
+778,30000777,Temporal,Pasivo,32,Nguyen LLC
+779,30000778,Permanente,Pasivo,39,Wright-Gallagher
+780,30000779,Permanente,Pasivo,47,Gonzalez Martin and
+781,30000780,Temporal,Pasivo,33,Waters-Stewart
+782,30000781,Permanente,Pasivo,9,Rogers Group
+783,30000782,Permanente,Activo,19,Gonzalez Hughes and
+784,30000783,Permanente,Activo,22,Campbell Inc
+785,30000784,Permanente,Activo,2,Pearson Martinez an
+786,30000785,Permanente,Activo,4,Braun-Daniels
+787,30000786,Permanente,Pasivo,44,Osborn-Simon
+788,30000787,Permanente,Activo,23,Riley Inc
+789,30000788,Permanente,Pasivo,15,Anderson White and 
+790,30000789,Permanente,Activo,45,Johnson-Lopez
+791,30000790,Permanente,Activo,38,Aguilar Ward and Ro
+792,30000791,Permanente,Pasivo,44,Chambers Sanchez an
+793,30000792,Permanente,Activo,14,Gonzalez Marsh and 
+794,30000793,Temporal,Activo,39,Andrews Inc
+795,30000794,Permanente,Pasivo,47,Bryant-Walker
+796,30000795,Temporal,Activo,10,Norris Foster and H
+797,30000796,Temporal,Activo,11,Harris Rodriguez an
+798,30000797,Permanente,Pasivo,40,Morgan Pearson and 
+799,30000798,Temporal,Pasivo,49,Hull Smith and Grav
+800,30000799,Temporal,Activo,43,Harris-Weaver
+801,30000800,Permanente,Activo,8,Mcgrath-Hunt
+802,30000801,Temporal,Activo,37,Spears Jones and Er
+803,30000802,Permanente,Activo,15,Huber-Pratt
+804,30000803,Permanente,Activo,48,Combs Fisher and Ga
+805,30000804,Permanente,Pasivo,27,Walker Inc
+806,30000805,Temporal,Pasivo,3,Holmes-Cantu
+807,30000806,Temporal,Pasivo,8,Martin Inc
+808,30000807,Temporal,Pasivo,7,Davis-Wood
+809,30000808,Permanente,Pasivo,45,Brown Flores and Mi
+810,30000809,Temporal,Activo,6,Smith Grant and Moo
+811,30000810,Permanente,Activo,42,Patterson Cox and J
+812,30000811,Permanente,Pasivo,34,Hodges-Medina
+813,30000812,Permanente,Pasivo,13,Lopez and Sons
+814,30000813,Temporal,Pasivo,15,Barrera-Brown
+815,30000814,Temporal,Activo,40,Davis Velasquez and
+816,30000815,Temporal,Activo,7,Garcia-Butler
+817,30000816,Permanente,Activo,45,Pierce Ltd
+818,30000817,Permanente,Pasivo,4,Peters Thompson and
+819,30000818,Permanente,Pasivo,36,Cohen Valentine and
+820,30000819,Permanente,Activo,47,Wright Craig and Bo
+821,30000820,Temporal,Activo,21,Vasquez Inc
+822,30000821,Permanente,Pasivo,23,Mcneil Richard and 
+823,30000822,Temporal,Pasivo,6,Martinez and Sons
+824,30000823,Permanente,Pasivo,36,Fuller-Gomez
+825,30000824,Permanente,Pasivo,4,Johnson Rivas and H
+826,30000825,Permanente,Activo,25,Lee Group
+827,30000826,Temporal,Pasivo,47,Green Carroll and S
+828,30000827,Permanente,Pasivo,20,Davila Greer and Wo
+829,30000828,Temporal,Pasivo,19,Wright-Campbell
+830,30000829,Temporal,Pasivo,17,Anderson PLC
+831,30000830,Permanente,Pasivo,47,Garcia Fleming and 
+832,30000831,Temporal,Pasivo,22,Johnson Rodriguez a
+833,30000832,Temporal,Activo,32,Morales-Perez
+834,30000833,Temporal,Pasivo,32,Burns-Anderson
+835,30000834,Permanente,Pasivo,42,Velazquez-Olson
+836,30000835,Temporal,Activo,39,Ortiz Group
+837,30000836,Temporal,Activo,4,Kim-West
+838,30000837,Temporal,Pasivo,25,Lindsey Thompson an
+839,30000838,Permanente,Pasivo,9,Dominguez Foster an
+840,30000839,Permanente,Pasivo,7,Hall Ltd
+841,30000840,Permanente,Pasivo,24,Chavez-Martin
+842,30000841,Permanente,Activo,31,Ward-Hickman
+843,30000842,Permanente,Pasivo,25,Bishop Harris and K
+844,30000843,Permanente,Pasivo,38,Jackson-Jones
+845,30000844,Permanente,Activo,30,Best Sellers and Mu
+846,30000845,Temporal,Activo,3,Levine Roberts and 
+847,30000846,Permanente,Activo,41,Cabrera-Smith
+848,30000847,Permanente,Activo,32,Norton Ltd
+849,30000848,Permanente,Pasivo,22,Hodges-Whitaker
+850,30000849,Temporal,Pasivo,47,Michael LLC
+851,30000850,Temporal,Pasivo,8,Navarro-Scott
+852,30000851,Temporal,Pasivo,45,Fitzgerald-Cooper
+853,30000852,Permanente,Pasivo,27,Smith-Barker
+854,30000853,Permanente,Pasivo,22,Jackson Arellano an
+855,30000854,Temporal,Activo,49,Poole Sanchez and C
+856,30000855,Permanente,Activo,9,Fleming Jenkins and
+857,30000856,Permanente,Activo,34,Lee Sims and Quinn
+858,30000857,Temporal,Activo,20,Fitzpatrick Ltd
+859,30000858,Temporal,Activo,2,Patrick Hill and Gr
+860,30000859,Permanente,Pasivo,11,Baker Adams and Bro
+861,30000860,Permanente,Pasivo,15,Jennings Fuller and
+862,30000861,Permanente,Activo,21,Jones Group
+863,30000862,Temporal,Pasivo,11,Daniel LLC
+864,30000863,Temporal,Pasivo,30,Hunter-Powell
+865,30000864,Permanente,Activo,24,Butler Group
+866,30000865,Temporal,Pasivo,36,Torres Peterson and
+867,30000866,Temporal,Pasivo,46,Stewart Inc
+868,30000867,Temporal,Activo,44,Johnson Shepherd an
+869,30000868,Permanente,Pasivo,32,Lee Hendrix and Atk
+870,30000869,Temporal,Activo,25,Marquez-Wilson
+871,30000870,Permanente,Pasivo,26,Reyes LLC
+872,30000871,Permanente,Pasivo,47,Montgomery Inc
+873,30000872,Temporal,Pasivo,3,Lang Mcconnell and 
+874,30000873,Temporal,Pasivo,41,Mendoza-Harris
+875,30000874,Temporal,Activo,44,Martin-Peters
+876,30000875,Permanente,Pasivo,4,Middleton Whitney a
+877,30000876,Temporal,Activo,39,Madden and Sons
+878,30000877,Temporal,Pasivo,2,Butler Valencia and
+879,30000878,Permanente,Activo,23,Bowman-Smith
+880,30000879,Permanente,Activo,14,Foster-Perry
+881,30000880,Temporal,Activo,30,Walsh-Velez
+882,30000881,Permanente,Activo,2,Brown-Miller
+883,30000882,Permanente,Activo,41,Martin and Sons
+884,30000883,Temporal,Pasivo,3,King Jones and Gibs
+885,30000884,Temporal,Pasivo,44,Smith PLC
+886,30000885,Temporal,Pasivo,8,Edwards Ltd
+887,30000886,Permanente,Pasivo,49,Pham Ltd
+888,30000887,Permanente,Activo,1,Deleon PLC
+889,30000888,Temporal,Pasivo,26,Martinez-Guerrero
+890,30000889,Temporal,Pasivo,13,Griffin and Sons
+891,30000890,Permanente,Activo,50,Diaz Edwards and Ci
+892,30000891,Permanente,Pasivo,36,Kim-Vasquez
+893,30000892,Temporal,Activo,36,Estrada-Williams
+894,30000893,Permanente,Activo,32,Jones Smith and Han
+895,30000894,Temporal,Activo,30,Burns Barber and Es
+896,30000895,Temporal,Pasivo,25,Henderson PLC
+897,30000896,Temporal,Activo,35,Wright-Thompson
+898,30000897,Temporal,Pasivo,6,White Bryan and Stu
+899,30000898,Temporal,Pasivo,22,Moore and Sons
+900,30000899,Temporal,Pasivo,22,Kim-Nguyen
+901,30000900,Temporal,Activo,14,Clark Williams and 
+902,30000901,Permanente,Pasivo,14,Stewart LLC
+903,30000902,Temporal,Pasivo,44,Foster-Escobar
+904,30000903,Temporal,Pasivo,7,Underwood and Sons
+905,30000904,Temporal,Pasivo,15,Pollard LLC
+906,30000905,Temporal,Activo,50,Gill LLC
+907,30000906,Permanente,Activo,47,Coleman Inc
+908,30000907,Permanente,Pasivo,20,Colon-Barton
+909,30000908,Permanente,Activo,10,Roman Mccarthy and 
+910,30000909,Temporal,Activo,3,Schaefer LLC
+911,30000910,Temporal,Activo,46,Wallace Ltd
+912,30000911,Temporal,Pasivo,16,Foster-Baker
+913,30000912,Temporal,Pasivo,16,Callahan-Hahn
+914,30000913,Permanente,Activo,20,Smith Valdez and Pu
+915,30000914,Temporal,Pasivo,33,Mosley Waters and C
+916,30000915,Temporal,Pasivo,49,Smith-Gonzalez
+917,30000916,Temporal,Pasivo,19,Coleman PLC
+918,30000917,Temporal,Pasivo,25,Burns Smith and Fis
+919,30000918,Permanente,Pasivo,4,Holder Smith and Du
+920,30000919,Temporal,Pasivo,2,Pierce Inc
+921,30000920,Permanente,Activo,49,Burke Wilson and Gi
+922,30000921,Temporal,Activo,24,Gonzalez PLC
+923,30000922,Permanente,Pasivo,47,Hunt Group
+924,30000923,Permanente,Activo,21,Frank Group
+925,30000924,Temporal,Activo,37,Salas-Padilla
+926,30000925,Permanente,Pasivo,39,Navarro King and Fl
+927,30000926,Permanente,Pasivo,9,George PLC
+928,30000927,Permanente,Activo,2,Crane Garrison and 
+929,30000928,Permanente,Pasivo,49,Gutierrez Nguyen an
+930,30000929,Temporal,Activo,38,Pineda Howell and H
+931,30000930,Temporal,Pasivo,38,Ramirez Cruz and Mi
+932,30000931,Permanente,Activo,34,Lamb LLC
+933,30000932,Temporal,Pasivo,33,Nelson Alexander an
+934,30000933,Permanente,Pasivo,1,Parks LLC
+935,30000934,Temporal,Pasivo,4,Mccoy-Scott
+936,30000935,Permanente,Pasivo,50,Wright Inc
+937,30000936,Permanente,Activo,27,Smith-Keller
+938,30000937,Permanente,Pasivo,46,Meyer Group
+939,30000938,Permanente,Pasivo,41,Chen Inc
+940,30000939,Temporal,Activo,41,Molina-Barrera
+941,30000940,Temporal,Activo,32,Harrington Macias a
+942,30000941,Temporal,Pasivo,48,Blake Group
+943,30000942,Permanente,Pasivo,9,Lewis Ltd
+944,30000943,Permanente,Pasivo,30,Salazar Ltd
+945,30000944,Temporal,Activo,28,Martin Group
+946,30000945,Temporal,Pasivo,19,Moore and Sons
+947,30000946,Permanente,Pasivo,17,Morgan-Tanner
+948,30000947,Temporal,Pasivo,16,Morales Mitchell an
+949,30000948,Temporal,Activo,9,Bell and Sons
+950,30000949,Permanente,Pasivo,5,Smith Mcdowell and 
+951,30000950,Temporal,Activo,35,Raymond Patterson a
+952,30000951,Temporal,Pasivo,17,Lambert PLC
+953,30000952,Temporal,Pasivo,42,Ellison and Sons
+954,30000953,Permanente,Pasivo,9,Hernandez Inc
+955,30000954,Temporal,Pasivo,27,Adams PLC
+956,30000955,Permanente,Pasivo,16,Ward PLC
+957,30000956,Temporal,Activo,40,Davis Abbott and Ho
+958,30000957,Temporal,Activo,23,Simpson Carlson and
+959,30000958,Permanente,Pasivo,46,Reynolds PLC
+960,30000959,Temporal,Pasivo,44,Shepherd-Hunter
+961,30000960,Permanente,Activo,45,Parker Johnston and
+962,30000961,Temporal,Activo,13,Mccormick-Williams
+963,30000962,Permanente,Activo,20,Rice Ltd
+964,30000963,Permanente,Pasivo,43,Haley-Carter
+965,30000964,Permanente,Activo,48,Strickland Ltd
+966,30000965,Temporal,Pasivo,40,Smith Combs and Tay
+967,30000966,Permanente,Activo,12,Rivera Henson and A
+968,30000967,Temporal,Pasivo,33,Washington Inc
+969,30000968,Permanente,Pasivo,41,Brown Robinson and 
+970,30000969,Temporal,Activo,35,Henry PLC
+971,30000970,Permanente,Pasivo,21,Dennis-Blackburn
+972,30000971,Temporal,Activo,6,Michael-Jones
+973,30000972,Temporal,Activo,43,Cook Ltd
+974,30000973,Permanente,Pasivo,35,Henry-Bell
+975,30000974,Temporal,Pasivo,46,Campbell-Rivera
+976,30000975,Permanente,Pasivo,19,Smith Inc
+977,30000976,Temporal,Pasivo,35,Perry and Sons
+978,30000977,Temporal,Pasivo,28,Thomas Rosario and 
+979,30000978,Temporal,Activo,13,Carrillo Group
+980,30000979,Temporal,Pasivo,18,Jones and Sons
+981,30000980,Permanente,Activo,32,Jenkins-Rivera
+982,30000981,Permanente,Pasivo,13,Hooper-Allen
+983,30000982,Temporal,Pasivo,19,Bradley-Jones
+984,30000983,Temporal,Activo,27,Baker PLC
+985,30000984,Permanente,Activo,41,Giles Ltd
+986,30000985,Permanente,Activo,30,Cruz Inc
+987,30000986,Temporal,Pasivo,47,Henderson Clark and
+988,30000987,Permanente,Activo,34,Waters-Smith
+989,30000988,Temporal,Activo,42,Parsons Ltd
+990,30000989,Permanente,Activo,44,Cole-Hampton
+991,30000990,Temporal,Activo,24,Harris-Dawson
+992,30000991,Temporal,Activo,19,Nelson-Branch
+993,30000992,Permanente,Pasivo,49,Carrillo Munoz and 
+994,30000993,Permanente,Activo,41,Russell Cox and Har
+995,30000994,Temporal,Pasivo,36,Richardson-Dean
+996,30000995,Permanente,Pasivo,5,Edwards Inc
+997,30000996,Permanente,Pasivo,19,Thompson-Stone
+998,30000997,Temporal,Activo,32,Myers-Moody
+999,30000998,Temporal,Pasivo,18,Wilson-Moody
+1000,30000999,Temporal,Pasivo,30,Wallace Jones and J

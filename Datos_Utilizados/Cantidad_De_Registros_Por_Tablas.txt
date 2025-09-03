@@ -1,0 +1,38 @@
+Docentes: 1000
+Familiares conyuge: 255
+Familiares hijos: 510
+Obras sociales: 1000
+Se afilian: 765
+Dependencia: 1000
+Organismos ads: 1487
+Aseguradoras: 50
+Seguros son provistos: 1050
+Cubre: 765
+Localidades: 50
+Direcciones: 14305
+Docente tiene direccion: 3005
+Empleadores: 200
+Contrata aseguradora: 250
+Cargos: 5000
+Antecedentes profesionales: 10000
+Sector privado: 4969
+Sector publico: 5031
+Instituciones: 1000
+Actividades de investigacion: 2000
+Datos de contacto: 1000
+Idiomas: 100
+Habla: 1000
+Instituciones que certifican idioma: 100
+Percibe pacibilidad: 1000
+Titulos: 1000
+Docente tiene titulo: 1000
+Instituciones que proveen titulo: 1000
+Cursos: 2000
+Empleados que tienen cargo: 1000
+Antecedentes academicos: 2000
+Antecedentes academicos que tienen cargo: 2000
+Publicaciones: 110000
+Elabora: 220442
+Participaciones cientificas: 1000
+Actividades de extension universitaria: 2000
+Actividades de extension que tienen cargo: 2000
